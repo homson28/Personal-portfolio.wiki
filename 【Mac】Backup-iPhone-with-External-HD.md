@@ -17,8 +17,8 @@ Finder（或旧版 iTunes）不允许改路径，但 macOS 支持符号链接—
 **2. 备份并清空原目录**
 打开「终端」（Terminal），执行：
 
+##### 先看看原来有没有备份（有的话先拷到移动硬盘）
 ```bash
-# 先看看原来有没有备份（有的话先拷到移动硬盘）
 mv ~/Library/Application\ Support/MobileSync/Backup /Volumes/LinDisk/iPhoneBackup
 ```
 
