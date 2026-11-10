@@ -19,19 +19,19 @@ Finder（或旧版 iTunes）不允许改路径，但 macOS 支持符号链接—
 
 ```bash
 # 先看看原来有没有备份（有的话先拷到移动硬盘）
-mv ~/Library/Application\ Support/MobileSync/Backup /Volumes/MyDisk/iPhoneBackup
+mv ~/Library/Application\ Support/MobileSync/Backup /Volumes/LinDisk/iPhoneBackup
 ```
 
 如果 `Backup` 文件夹不存在，直接在移动硬盘上建一个：
 
 ```bash
-mkdir -p /Volumes/MyDisk/iPhoneBackup
+mkdir -p /Volumes/LinDisk/iPhoneBackup
 ```
 
 **3. 创建符号链接**
 
 ```bash
-ln -s /Volumes/MyDisk/iPhoneBackup ~/Library/Application\ Support/MobileSync/Backup
+ln -s /Volumes/LinDisk/iPhoneBackup ~/Library/Application\ Support/MobileSync/Backup
 ```
 
 **4. 验证**
